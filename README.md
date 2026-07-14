@@ -87,7 +87,7 @@ Build intelligent systems that bridge Electronics, AI, and Real-world Applicatio
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anki-eliza&layout=compact&theme=radical&hide_border=true&border_radius=15" />
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anki-eliza&layout=compact&langs_count=8&hide_border=true&theme=radical&cache_seconds=86400"/>
 </p>
 
 ## 📈 Contribution Graph
