@@ -84,12 +84,6 @@ Build intelligent systems that bridge Electronics, AI, and Real-world Applicatio
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=anki-eliza&theme=radical&hide_border=true&border_radius=15" />
 </p>
 
-## 💻 Most Used Languages
-
-<p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anki-eliza&layout=compact&langs_count=8&hide_border=true&theme=radical&cache_seconds=86400"/>
-</p>
-
 ## 📈 Contribution Graph
 
 <p align="center">
@@ -100,22 +94,6 @@ Build intelligent systems that bridge Electronics, AI, and Real-world Applicatio
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=anki-eliza&label=Profile%20Views&color=ff69b4&style=for-the-badge" />
-</p>
-
-## ⚡ GitHub Summary Cards
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anki-eliza&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anki-eliza&theme=radical" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anki-eliza&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anki-eliza&theme=radical" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anki-eliza&theme=radical&utcOffset=5.5" />
 </p>
 
 ---
