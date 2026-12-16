@@ -89,8 +89,8 @@
 </p>
 
 <p align="center">
-  <code>CH2 ✿ contribution waveform</code><br><br>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anki-eliza&bg_color=2A1245&color=E9D5FF&line=F9A8D4&point=FBCFE8&area=true&area_color=7C3AED&hide_border=true" alt="Contribution graph" />
+  <code>CH2 ✿ contribution signal</code><br><br>
+  <img width="100%" src="https://ghchart.rshah.org/9333EA/anki-eliza" alt="Contribution graph" />
 </p>
 
 ## ✍️ Random Dev Quote
