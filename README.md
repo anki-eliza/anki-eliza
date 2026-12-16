@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,50:9333EA,100:E9D5FF&height=230&section=header&text=Hi,%20I'm%20Ankita%20%F0%9F%92%9C&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=%E2%9C%A8%20Ankita%20Mandal%20%E2%9C%A8&descSize=20&descAlignY=58&animation=fadeIn" alt="Hi, I'm Ankita Mandal" />
+  <img width="100%" src="./banner.svg" alt="Ankita Mandal: circuits, signals, intelligence" />
 </p>
 
 <p align="center">
@@ -10,7 +10,18 @@
   <img src="https://komarev.com/ghpvc/?username=anki-eliza&label=Visitors&color=9333ea&style=for-the-badge" alt="Profile views" />
 </p>
 
-<p align="center">🔮 ･ﾟ✧ 🌸 ✧ﾟ･ 🔮</p>
+<p align="center"><img width="100%" src="./divider.svg" alt="" /></p>
+
+## 🔌 System Pinout
+
+```text
+                    ┌───────∪───────┐
+       Curiosity ──▶│ 1          8  │◀── VCC: Chai & Code
+          Python ◀──│ 2  ANKITA  7  │──▶ Signal Processing
+             C++ ◀──│ 3   MCU    6  │──▶ Embedded Systems
+             GND ───│ 4          5  │──▶ AI / ML
+                    └───────────────┘
+```
 
 ## 🌸 About Me
 
@@ -19,9 +30,9 @@
 - 🎯 Goal: build intelligent systems that bridge electronics, AI and real-world applications
 - 💃 Classical dancer and lifelong learner
 
-<p align="center">🔮 ･ﾟ✧ 🌸 ✧ﾟ･ 🔮</p>
+<p align="center"><img width="100%" src="./divider.svg" alt="" /></p>
 
-## 💌 Let's Connect
+## 📡 Transmit a Signal
 
 <p align="center">
   <a href="https://instagram.com/bloom_codes"><img src="https://img.shields.io/badge/Instagram-C084FC?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -32,7 +43,7 @@
   <a href="mailto:ankitamandal.10h.2@gmail.com"><img src="https://img.shields.io/badge/Email-581C87?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## 🪄 Tech Stack
+## 🧰 Component Library
 
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-6D28D9?style=for-the-badge&logo=python&logoColor=white)
@@ -73,9 +84,9 @@
 ![AVR](https://img.shields.io/badge/AVR-Microcontrollers-C084FC?style=for-the-badge&labelColor=7E22CE)
 ![ATmega32A](https://img.shields.io/badge/ATmega32A-MCU-C084FC?style=for-the-badge&labelColor=7E22CE)
 
-<p align="center">🔮 ･ﾟ✧ 🌸 ✧ﾟ･ 🔮</p>
+<p align="center"><img width="100%" src="./divider.svg" alt="" /></p>
 
-## 📊 GitHub Magic
+## 📟 Oscilloscope Readings
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=anki-eliza&hide_border=true&border_radius=15&background=1E1030&ring=C084FC&fire=F0ABFC&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=D8B4FE&sideLabels=D8B4FE&dates=A78BFA" alt="GitHub streak" />
