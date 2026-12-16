@@ -1,33 +1,47 @@
-<p align="center">
-  <img width="100%" src="./banner.svg" alt="Ankita Mandal: circuits, signals, intelligence" />
-</p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:5B21B6,50:9333EA,100:DB2777&text=Ankita%20Mandal&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Electrical%20Engineering%20%7C%20Signals%20%7C%20AI&descAlignY=60&animation=twinkling" alt="Ankita Mandal" /></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=A855F7&center=true&vCenter=true&width=600&lines=Electrical+Engineering+%40+NIT+Agartala;AI+%7C+ML+%7C+Embedded+Systems+%7C+Web3;Signal+Processing+Enthusiast;Always+learning+something+new+%F0%9F%8C%B8" alt="Typing introduction" />
-</p>
+<p align="center"><img width="80%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&color=C084FC&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile+%F0%9F%92%9C;Circuits%2C+signals+and+code;Always+learning%2C+always+building" alt="Welcome" /></p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anki-eliza&label=Visitors&color=9333ea&style=for-the-badge" alt="Profile views" />
-</p>
+<p align="center"><img width="180" src="https://komarev.com/ghpvc/?username=anki-eliza&label=VISITORS&color=9333ea&style=for-the-badge" alt="Profile views" /></p>
 
-<p align="center"><img width="100%" src="./divider.svg" alt="" /></p>
+<p align="center"><img width="100%" src="./terminal.svg" alt="Terminal: Ankita Mandal, electrical engineering student at NIT Agartala, interested in AI, ML, embedded systems, signal processing and Web3" /></p>
 
-## 🔌 System Pinout
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7C3AED,100:DB2777&text=About%20Me&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="About Me" />
 
-<p align="center">
-  <img width="100%" src="./pinout.svg" alt="Ankita MCU pinout: curiosity, Python, C++, GND, coffee and code, signal processing, embedded systems, AI and ML" />
-</p>
+<p align="center"><img width="100%" src="./pinout.svg" alt="Ankita MCU pinout" /></p>
 
-## 🌸 About Me
-
-- 🎓 Pursuing a B.Tech in **Electrical Engineering** at **NIT Agartala**
-- 🤖 Passionate about **AI, Machine Learning, Data Science, Computer Vision, Embedded Systems** and **Signal Processing**
-- 🎯 Goal: build intelligent systems that bridge electronics, AI and real-world applications
+- 🎓 B.Tech in **Electrical Engineering**, **NIT Agartala**
 - 💃 Classical dancer and lifelong learner
 
-<p align="center"><img width="100%" src="./divider.svg" alt="" /></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7C3AED,100:DB2777&text=Tech%20Stack&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="Tech Stack" />
 
-## 📡 Transmit a Signal
+<p align="center"><img width="100%" src="./orbit.svg" alt="Skills orbiting: ESP32, Arduino, ATmega32A, AVR, MATLAB, Python, SolidWorks, C++, NumPy, SciPy, OpenCV, Scikit-learn" /></p>
+
+<p align="center"><img width="100%" src="https://skillicons.dev/icons?i=py,c,cpp,java,js,solidity,bash,html,css,bootstrap,jquery,flask,nodejs,vue,mysql,postgres,sqlite,arduino,opencv,sklearn&theme=dark&perline=10" alt="Tech stack icons" /></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/MATLAB-9333EA?style=for-the-badge" alt="MATLAB" />
+<img src="https://img.shields.io/badge/ESP32-9333EA?style=for-the-badge" alt="ESP32" />
+<img src="https://img.shields.io/badge/SolidWorks-9333EA?style=for-the-badge" alt="SolidWorks" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7C3AED,100:DB2777&text=GitHub%20Dashboard&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="GitHub Dashboard" />
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anki-eliza&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+<img width="49%" src="https://streak-stats.demolab.com?user=anki-eliza&theme=radical&hide_border=true" alt="Streak" />
+</p>
+
+<p align="center"><img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" /></p>
+
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/anki-eliza/anki-eliza/output/github-snake-dark.svg" alt="Contribution snake" /></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7C3AED,100:DB2777&text=Goals&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="Goals" />
+
+- ⚡ Bridge electronics, AI and real-world applications
+- 🤖 Grow in machine learning, computer vision and embedded systems
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7C3AED,100:DB2777&text=Lets%20Connect&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="Lets Connect" />
 
 <p align="center">
   <a href="https://instagram.com/bloom_codes"><img src="https://img.shields.io/badge/Instagram-C084FC?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -38,67 +52,4 @@
   <a href="mailto:ankitamandal.10h.2@gmail.com"><img src="https://img.shields.io/badge/Email-581C87?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## 🧰 Component Library
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-6D28D9?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-6D28D9?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-6D28D9?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-6D28D9?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=for-the-badge&logo=javascript&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-6D28D9?style=for-the-badge&logo=solidity&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-6D28D9?style=for-the-badge)
-![Bash](https://img.shields.io/badge/Bash-6D28D9?style=for-the-badge&logo=gnubash&logoColor=white)
-
-### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-7C3AED?style=for-the-badge&logo=css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7C3AED?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-7C3AED?style=for-the-badge&logo=jquery&logoColor=white)
-![Jinja](https://img.shields.io/badge/Jinja-7C3AED?style=for-the-badge&logo=jinja&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-7C3AED?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-7C3AED?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-7C3AED?style=for-the-badge&logo=vuedotjs&logoColor=white)
-
-### 🤖 AI, Data Science & Signal Processing
-![NumPy](https://img.shields.io/badge/NumPy-9333EA?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-9333EA?style=for-the-badge&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-9333EA?style=for-the-badge&logo=scipy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-9333EA?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-9333EA?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-9333EA?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-9333EA?style=for-the-badge&logo=opencv&logoColor=white)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-A855F7?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-A855F7?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-A855F7?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### ⚡ Embedded Systems & Hardware
-![Arduino](https://img.shields.io/badge/Arduino-C084FC?style=for-the-badge&logo=arduino&logoColor=white)
-![AVR](https://img.shields.io/badge/AVR-Microcontrollers-C084FC?style=for-the-badge&labelColor=7E22CE)
-![ATmega32A](https://img.shields.io/badge/ATmega32A-MCU-C084FC?style=for-the-badge&labelColor=7E22CE)
-
-<p align="center"><img width="100%" src="./divider.svg" alt="" /></p>
-
-## 📟 Oscilloscope Readings
-
-<p align="center">
-  <code>CH1 ♡ streak signal</code><br><br>
-  <img src="https://streak-stats.demolab.com?user=anki-eliza&hide_border=true&border_radius=15&background=2A1245&ring=F9A8D4&fire=F9A8D4&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=D8B4FE&sideLabels=D8B4FE&dates=A78BFA" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <code>CH2 ✿ contribution signal</code><br><br>
-  <img width="100%" src="https://ghchart.rshah.org/9333EA/anki-eliza" alt="Contribution graph" />
-</p>
-
-## ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Random developer quote" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:DB2777&height=120&section=footer" alt="" />
-</p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:DB2777,100:5B21B6&animation=twinkling" alt="" /></p>
