@@ -14,14 +14,9 @@
 
 ## 🔌 System Pinout
 
-```text
-                    ┌───────∪───────┐
-       Curiosity ──▶│ 1          8  │◀── VCC: Chai & Code
-          Python ◀──│ 2  ANKITA  7  │──▶ Signal Processing
-             C++ ◀──│ 3   MCU    6  │──▶ Embedded Systems
-             GND ───│ 4          5  │──▶ AI / ML
-                    └───────────────┘
-```
+<p align="center">
+  <img width="100%" src="./pinout.svg" alt="Ankita MCU pinout: curiosity, Python, C++, GND, coffee and code, signal processing, embedded systems, AI and ML" />
+</p>
 
 ## 🌸 About Me
 
@@ -89,11 +84,13 @@
 ## 📟 Oscilloscope Readings
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anki-eliza&hide_border=true&border_radius=15&background=1E1030&ring=C084FC&fire=F0ABFC&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=D8B4FE&sideLabels=D8B4FE&dates=A78BFA" alt="GitHub streak" />
+  <code>CH1 ♡ streak signal</code><br><br>
+  <img src="https://streak-stats.demolab.com?user=anki-eliza&hide_border=true&border_radius=15&background=2A1245&ring=F9A8D4&fire=F9A8D4&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=D8B4FE&sideLabels=D8B4FE&dates=A78BFA" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anki-eliza&bg_color=1E1030&color=E9D5FF&line=C084FC&point=F0ABFC&area=true&area_color=7C3AED&hide_border=true" alt="Contribution graph" />
+  <code>CH2 ✿ contribution waveform</code><br><br>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anki-eliza&bg_color=2A1245&color=E9D5FF&line=F9A8D4&point=FBCFE8&area=true&area_color=7C3AED&hide_border=true" alt="Contribution graph" />
 </p>
 
 ## ✍️ Random Dev Quote
@@ -103,5 +100,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E9D5FF,50:9333EA,100:5B21B6&height=120&section=footer" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:DB2777&height=120&section=footer" alt="" />
 </p>
