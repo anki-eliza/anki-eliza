@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=A855F7&center=true&vCenter=true&width=600&lines=Electrical+Engineering+%40+NIT+Agartala;Data+Science+%40+IIT+Madras;AI+%7C+ML+%7C+Embedded+Systems+%7C+Web3;Signal+Processing+Enthusiast;Always+learning+something+new+%F0%9F%8C%B8" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=A855F7&center=true&vCenter=true&width=600&lines=Electrical+Engineering+%40+NIT+Agartala;AI+%7C+ML+%7C+Embedded+Systems+%7C+Web3;Signal+Processing+Enthusiast;Always+learning+something+new+%F0%9F%8C%B8" alt="Typing introduction" />
 </p>
 
 <p align="center">
@@ -15,7 +15,6 @@
 ## 🌸 About Me
 
 - 🎓 Pursuing a B.Tech in **Electrical Engineering** at **NIT Agartala**
-- 📊 Pursuing a BS in **Data Science and Applications** at **IIT Madras**
 - 🤖 Passionate about **AI, Machine Learning, Data Science, Computer Vision, Embedded Systems** and **Signal Processing**
 - 🎯 Goal: build intelligent systems that bridge electronics, AI and real-world applications
 - 💃 Classical dancer and lifelong learner
